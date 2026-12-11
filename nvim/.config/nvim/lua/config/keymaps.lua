@@ -40,5 +40,4 @@ vim.keymap.set(
 )
 
 vim.keymap.set("i", "<C-c>", "<Esc>")
-vim.keymap.set("n", "Q", "<nop>")
 vim.keymap.set("n", "<C-z>", "<nop>")
