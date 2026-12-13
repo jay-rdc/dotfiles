@@ -27,7 +27,7 @@ Item {
       "(grep '^cpu ' /proc/stat; sleep 0.1; grep '^cpu ' /proc/stat) | awk '{t=0; for(i=2;i<=NF;i++) t+=$i; id=$5+$6} NR==1{t1=t; id1=id} NR==2{dt=t-t1; did=id-id1; printf \"%.0f%%\\n\", 100*(dt-did)/dt}'; " +
 
       // [1] CPU temp
-      "awk '{printf \"%.1f°C\\n\", $1/1000}' /sys/class/hwmon/hwmon4/temp3_input; " +
+      "awk '{printf \"%.1f°C\\n\", $1/1000}' /sys/class/hwmon/hwmon5/temp3_input; " +
 
       // [2] GPU usage
       "cat /sys/class/drm/card1/device/gpu_busy_percent; " +
